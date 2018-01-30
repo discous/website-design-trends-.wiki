@@ -1,4 +1,7 @@
 <p>The landscape  of website design is evolving constantly. Something that seemed modern and  fresh yesterday may appear outdated overnight.   But you need to know that trends that dismissed once can cycle back  unexpectedly in the forthcoming years. To help you in preparing well for  wherever the tides of website design takes us in this year, we&rsquo;ve compiled a  list of certain trends that you need to look for. Check them out in the  following write-up and get inspired to work well on your website design  projects in 2018. </p>
+
+<p style="text-align:center,"><img src="https://preview.ibb.co/fgZUM6/development.jpg"></p>
+
 <p>  •    <strong>Bold  Typography</strong> </p>
 <p>  More and more  organizations these days are opting for big and bold typography in order to  anchor the homepages. This particular style works best when rest of the web  page is kept clean and minimal. The companies offering the services of <a href="https://www.tyrannywebdesign.com.au/">website design in Melbourne</a> are  indeed the most coveted ones these days as they offer eye-catching solutions  that gratify the clients to the utmost level. </p>
 <p>  •    <strong>Cinemagraphs</strong></p>
